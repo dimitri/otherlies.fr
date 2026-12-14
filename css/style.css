@@ -239,10 +239,10 @@ img { display: block; max-width: 100%; }
   transform: translateY(-2px);
 }
 
-/* vertical social rail on hero */
+/* vertical social rail on hero — right edge, clear of the title/tagline */
 .hero-social {
   position: absolute;
-  left: var(--pad-x);
+  right: var(--pad-x);
   bottom: clamp(60px, 12vh, 130px);
   display: none;            /* shown on wide screens via media query */
   flex-direction: column;
@@ -417,6 +417,20 @@ img { display: block; max-width: 100%; }
   font-size: 1.5rem;
   color: var(--gel);
   margin-bottom: 10px;
+}
+.disc-tag {
+  display: inline-block;
+  margin-left: 10px;
+  padding: 3px 10px;
+  font-family: var(--font-ui);
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  vertical-align: middle;
+  color: var(--rose);
+  border: 1px solid var(--rose);
+  border-radius: var(--pill);
 }
 
 /* --------------------------------------------------------------- band */
